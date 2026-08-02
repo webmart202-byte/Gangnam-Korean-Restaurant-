@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --bg-dark: #0C0A09;
+    --bg-card: #141210;
+    --bg-footer: #080706;
+    --gold-primary: #C5A059;
+    --gold-light: #E2C485;
+    --gold-dark: #A4803B;
+    --border-gold: rgba(197, 160, 89, 0.3);
+  }
+
+  body {
+    background-color: #0C0A09;
+    color: #F5F2ED;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-luxury {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-brand {
+    font-family: 'Cinzel', serif;
+  }
+}
+
+/* Custom Utilities for Artistic Flair Theme */
+.text-gold-artistic {
+  color: #C5A059;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F3E5AB 0%, #C5A059 50%, #987532 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-solid {
+  background-color: #C5A059;
+  color: #000000;
+}
+
+.bg-gold-solid:hover {
+  background-color: #b59049;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #d8b36c 0%, #C5A059 50%, #a4803b 100%);
+  color: #000000;
+}
+
+.bg-gold-gradient-hover:hover {
+  background: linear-gradient(135deg, #e5c07a 0%, #d4ad64 50%, #b28e47 100%);
+}
+
+.border-gold-artistic {
+  border-color: rgba(197, 160, 89, 0.3);
+}
+
+.border-gold-glow {
+  border-color: rgba(197, 160, 89, 0.5);
+  box-shadow: 0 0 20px rgba(197, 160, 89, 0.15);
+}
+
+.glow-gold-sm {
+  box-shadow: 0 0 20px rgba(197, 160, 89, 0.15);
+}
+
+.glow-gold-lg {
+  box-shadow: 0 0 40px rgba(197, 160, 89, 0.25);
+}
+
+/* Texture Pattern Overlay */
+.bg-artistic-dots {
+  background-image: radial-gradient(#C5A059 0.5px, transparent 0.5px);
+  background-size: 40px 40px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0C0A09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1C1917;
+  border-radius: 4px;
+  border: 1px solid rgba(197, 160, 89, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #292524;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+}
+
+.animate-float {
+  animation: float-slow 6s ease-in-out infinite;
+}
